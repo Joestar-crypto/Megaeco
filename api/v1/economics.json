@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T00:48:03.350Z",
+  "asOf": "2026-12-03T00:50:29.242Z",
   "source": "MegaETH Blockscout token snapshots, Aave address book, and World Markets lending snapshot.",
   "methodology": {
     "m0": "M0 = total tokenized USDM supply minus USDM held in tracked lending vaults and reserves. DEX and spot balances stay inside M0.",
@@ -9,16 +9,12 @@
     "symbol": "USDM",
     "address": "0xfafddbb3fc7688494971a79cc65dca3ef82079e7",
     "supply": 19759286.669407,
-    "priceUsd": 0.997745,
+    "priceUsd": 1.003,
     "source": "Blockscout /api/v2/tokens/0xfafddbb3fc7688494971a79cc65dca3ef82079e7"
   },
   "m0": {
-    "value": 16724025.026879,
+    "value": 16725281.624769,
     "points": [
-      {
-        "timestamp": 1788479999999,
-        "value": 16473196.728081
-      },
       {
         "timestamp": 1788566399999,
         "value": 16474105.530414
@@ -374,6 +370,10 @@
       {
         "timestamp": 1796255999999,
         "value": 16724025.026879
+      },
+      {
+        "timestamp": 1796342399999,
+        "value": 16725281.624769
       }
     ],
     "components": [
@@ -385,7 +385,7 @@
       },
       {
         "label": "Aave USDM reserve",
-        "value": -2469661.642528,
+        "value": -2468405.044638,
         "role": "subtract",
         "color": "#C586FF",
         "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
@@ -399,19 +399,15 @@
       },
       {
         "label": "M0",
-        "value": 16724025.026879,
+        "value": 16725281.624769,
         "role": "result",
         "color": "#90D79F"
       }
     ]
   },
   "m1": {
-    "value": 21439895.063074,
+    "value": 21440028.003451,
     "points": [
-      {
-        "timestamp": 1788479999999,
-        "value": 23696263.1929
-      },
       {
         "timestamp": 1788566399999,
         "value": 23697529.5265
@@ -767,18 +763,22 @@
       {
         "timestamp": 1796255999999,
         "value": 21439895.063074
+      },
+      {
+        "timestamp": 1796342399999,
+        "value": 21440028.003451
       }
     ],
     "components": [
       {
         "label": "M0",
-        "value": 16724025.026879,
+        "value": 16725281.624769,
         "role": "base",
         "color": "#90D79F"
       },
       {
         "label": "Aave aMegUSDm deposits",
-        "value": 4150270.036195,
+        "value": 4149146.378682,
         "role": "deposit",
         "color": "#C586FF",
         "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
@@ -792,7 +792,7 @@
       },
       {
         "label": "M1",
-        "value": 21439895.063074,
+        "value": 21440028.003451,
         "role": "result",
         "color": "#F5AF94"
       }
@@ -800,12 +800,12 @@
   },
   "lending": {
     "vaultUsdm": {
-      "total": 3035261.642528,
+      "total": 3034005.044638,
       "sources": [
         {
           "protocol": "Aave V3",
           "label": "USDM reserve in aMegUSDm contract",
-          "amount": 2469661.642528,
+          "amount": 2468405.044638,
           "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500",
           "underlying": "0xfafddbb3fc7688494971a79cc65dca3ef82079e7"
         },
@@ -819,12 +819,12 @@
       ]
     },
     "demandDeposits": {
-      "total": 4715870.036195,
+      "total": 4714746.378682,
       "sources": [
         {
           "protocol": "Aave V3",
           "label": "aMegUSDm total supply",
-          "amount": 4150270.036195,
+          "amount": 4149146.378682,
           "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
         },
         {
@@ -843,13 +843,13 @@
       "usdmAToken": {
         "symbol": "aMegUSDm",
         "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500",
-        "totalSupply": 4150270.036195,
-        "underlyingUsdmReserve": 2469661.642528
+        "totalSupply": 4149146.378682,
+        "underlyingUsdmReserve": 2468405.044638
       },
       "usdmVariableDebt": {
         "symbol": "variableDebtMegUSDm",
         "address": "0x6b408d6c479c304794abc60a4693a3ad2d3c2d0d",
-        "totalSupply": 1680600.86811
+        "totalSupply": 1680770.699169
       }
     },
     "excluded": [
