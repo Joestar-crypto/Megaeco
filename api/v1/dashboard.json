@@ -1,13 +1,13 @@
 {
   "apiVersion": "1.0",
   "name": "MegaFees Dashboard API",
-  "generatedAt": "2026-12-05T23:59:59.999Z",
+  "generatedAt": "2026-12-06T23:59:59.999Z",
   "documentation": "/api/",
   "manifest": "/api/v1/index.json",
   "datasets": {
     "network": {
       "economics": {
-        "asOf": "2026-12-05T00:36:33.276Z",
+        "asOf": "2026-12-06T00:39:19.617Z",
         "source": "MegaETH Blockscout token snapshots, Aave address book, and World Markets lending snapshot.",
         "methodology": {
           "m0": "M0 = total tokenized USDM supply minus USDM held in tracked lending vaults and reserves. DEX and spot balances stay inside M0.",
@@ -16,17 +16,13 @@
         "usdm": {
           "symbol": "USDM",
           "address": "0xfafddbb3fc7688494971a79cc65dca3ef82079e7",
-          "supply": 19659276.564799,
-          "priceUsd": 0.986282,
+          "supply": 19514961.86058,
+          "priceUsd": 1.003,
           "source": "Blockscout /api/v2/tokens/0xfafddbb3fc7688494971a79cc65dca3ef82079e7"
         },
         "m0": {
-          "value": 16628912.571792,
+          "value": 16484293.738371,
           "points": [
-            {
-              "timestamp": 1788739199999,
-              "value": 16487717.490662
-            },
             {
               "timestamp": 1788825599999,
               "value": 16489277.138317
@@ -382,18 +378,22 @@
             {
               "timestamp": 1796515199999,
               "value": 16628912.571792
+            },
+            {
+              "timestamp": 1796601599999,
+              "value": 16484293.738371
             }
           ],
           "components": [
             {
               "label": "Tokenized USDM supply",
-              "value": 19659276.564799,
+              "value": 19514961.86058,
               "role": "supply",
               "color": "#FF8AA8"
             },
             {
               "label": "Aave USDM reserve",
-              "value": -2464763.993007,
+              "value": -2465068.122209,
               "role": "subtract",
               "color": "#C586FF",
               "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
@@ -407,19 +407,15 @@
             },
             {
               "label": "M0",
-              "value": 16628912.571792,
+              "value": 16484293.738371,
               "role": "result",
               "color": "#90D79F"
             }
           ]
         },
         "m1": {
-          "value": 21338326.118757,
+          "value": 21193749.399627,
           "points": [
-            {
-              "timestamp": 1788739199999,
-              "value": 23700106.031377
-            },
             {
               "timestamp": 1788825599999,
               "value": 23701121.770393
@@ -775,18 +771,22 @@
             {
               "timestamp": 1796515199999,
               "value": 21338326.118757
+            },
+            {
+              "timestamp": 1796601599999,
+              "value": 21193749.399627
             }
           ],
           "components": [
             {
               "label": "M0",
-              "value": 16628912.571792,
+              "value": 16484293.738371,
               "role": "base",
               "color": "#90D79F"
             },
             {
               "label": "Aave aMegUSDm deposits",
-              "value": 4143813.546965,
+              "value": 4143855.661256,
               "role": "deposit",
               "color": "#C586FF",
               "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
@@ -800,7 +800,7 @@
             },
             {
               "label": "M1",
-              "value": 21338326.118757,
+              "value": 21193749.399627,
               "role": "result",
               "color": "#F5AF94"
             }
@@ -808,12 +808,12 @@
         },
         "lending": {
           "vaultUsdm": {
-            "total": 3030363.993007,
+            "total": 3030668.122209,
             "sources": [
               {
                 "protocol": "Aave V3",
                 "label": "USDM reserve in aMegUSDm contract",
-                "amount": 2464763.993007,
+                "amount": 2465068.122209,
                 "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500",
                 "underlying": "0xfafddbb3fc7688494971a79cc65dca3ef82079e7"
               },
@@ -827,12 +827,12 @@
             ]
           },
           "demandDeposits": {
-            "total": 4709413.546965,
+            "total": 4709455.661256,
             "sources": [
               {
                 "protocol": "Aave V3",
                 "label": "aMegUSDm total supply",
-                "amount": 4143813.546965,
+                "amount": 4143855.661256,
                 "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500"
               },
               {
@@ -851,13 +851,13 @@
             "usdmAToken": {
               "symbol": "aMegUSDm",
               "address": "0x5df82810cb4b8f3e0da3c031ccc9208ee9cf9500",
-              "totalSupply": 4143813.546965,
-              "underlyingUsdmReserve": 2464763.993007
+              "totalSupply": 4143855.661256,
+              "underlyingUsdmReserve": 2465068.122209
             },
             "usdmVariableDebt": {
               "symbol": "variableDebtMegUSDm",
               "address": "0x6b408d6c479c304794abc60a4693a3ad2d3c2d0d",
-              "totalSupply": 1679075.473658
+              "totalSupply": 1678825.8457
             }
           },
           "excluded": [
@@ -2269,20 +2269,16 @@
           "usd": 1964249.978211,
           "supply": 107938751.04,
           "tryUsd": 0.018197820146,
-          "asOf": "2026-12-05T00:36:33.222Z"
+          "asOf": "2026-12-06T00:39:19.550Z"
         },
         "price": {
           "usd": 0.02447906,
           "ratio": 1.34516441,
           "tryUsd": 0.018197820146,
-          "asOf": "2026-12-05T00:36:33.222Z"
+          "asOf": "2026-12-06T00:39:19.550Z"
         },
         "tryUsdSeries": {
           "points": [
-            {
-              "timestamp": 1791417599999,
-              "value": 0.019034255099
-            },
             {
               "timestamp": 1791503999999,
               "value": 0.01902644181
@@ -2518,42 +2514,46 @@
             {
               "timestamp": 1796515199999,
               "value": 0.018197820146
+            },
+            {
+              "timestamp": 1796601599999,
+              "value": 0.018197820146
             }
           ],
-          "asOf": "2026-12-05T23:59:59.999Z",
+          "asOf": "2026-12-06T23:59:59.999Z",
           "windowDays": 60
         },
         "stakingYield": {
           "points": [
             {
-              "distributionId": "fundamental-2026-12-05",
-              "distributionDate": "2026-12-05",
-              "periodStartDate": "2026-12-04",
-              "periodEndDate": "2026-12-05",
+              "distributionId": "fundamental-2026-12-06",
+              "distributionDate": "2026-12-06",
+              "periodStartDate": "2026-12-05",
+              "periodEndDate": "2026-12-06",
               "periodDays": 1,
               "stakingYieldItry": 0,
               "netYieldItry": 0,
               "additionalYieldItry": 0,
               "averageStakedItry": null,
-              "periodReturn": 0.001006174746,
-              "apy": 0.443497727026
+              "periodReturn": 0,
+              "apy": 0
             }
           ],
           "totalItry": 16397327.797951,
-          "windowStart": "2026-12-05",
-          "windowEnd": "2026-12-05",
+          "windowStart": "2026-12-06",
+          "windowEnd": "2026-12-06",
           "windowDays": 1
         },
         "apySnapshot": {
-          "stakingApy": 0.443497726878,
-          "stakingApr": 0.36725378229,
+          "stakingApy": 0,
+          "stakingApr": 0,
           "totalStakedItry": 82698451.988911,
           "totalStakingYieldItry": 16397327.797951,
           "distributionsUsed": 1,
           "coveredDays": 1,
-          "periodStartDate": "2026-12-04",
-          "periodEndDate": "2026-12-05",
-          "lastDistributionDate": "2026-12-05"
+          "periodStartDate": "2026-12-05",
+          "periodEndDate": "2026-12-06",
+          "lastDistributionDate": "2026-12-06"
         },
         "sofrRate": {
           "rate": 0.0393536,
@@ -2564,14 +2564,10 @@
           "ratio": 0.766160912481,
           "locked": 82698451.988911,
           "supply": 107938751.04,
-          "asOf": "2026-12-05T00:36:33.222Z"
+          "asOf": "2026-12-06T00:39:19.550Z"
         },
         "witryRateSeries": {
           "points": [
-            {
-              "timestamp": 1791417599999,
-              "value": 1.2700124
-            },
             {
               "timestamp": 1791503999999,
               "value": 1.27113573
@@ -2807,6 +2803,10 @@
             {
               "timestamp": 1796515199999,
               "value": 1.34516441
+            },
+            {
+              "timestamp": 1796601599999,
+              "value": 1.34516441
             }
           ],
           "windowDays": 60
@@ -2815,10 +2815,10 @@
           "token": "WITRY",
           "tokenAddress": "0x15B271D9012b5820FC42b1c495B4C1e206547De5",
           "sourceUrl": "https://megaeth.blockscout.com/token/0x15B271D9012b5820FC42b1c495B4C1e206547De5",
-          "rawHolderCount": 169,
-          "holderCount": 145,
+          "rawHolderCount": 168,
+          "holderCount": 144,
           "excludedContractCount": 24,
-          "totalBalance": 45956077.596533,
+          "totalBalance": 45904240.647533,
           "worldMarkets": {
             "address": "0x5e3ae52eba0f9740364bd5dd39738e1336086a8b",
             "balance": 301126.120307
@@ -2830,8 +2830,8 @@
               "max": null,
               "count": 1,
               "balance": 301126.120307,
-              "countSharePct": 0.6896551724137931,
-              "balanceSharePct": 0.6552476539684594,
+              "countSharePct": 0.6944444444444444,
+              "balanceSharePct": 0.6559875864614492,
               "color": "#f97357"
             },
             {
@@ -2840,8 +2840,8 @@
               "max": null,
               "count": 1,
               "balance": 25228396.632,
-              "countSharePct": 0.6896551724137931,
-              "balanceSharePct": 54.896757842325606,
+              "countSharePct": 0.6944444444444444,
+              "balanceSharePct": 54.958749510119176,
               "color": "#f4b66b"
             },
             {
@@ -2850,8 +2850,8 @@
               "max": 10000000,
               "count": 3,
               "balance": 17980218.60128,
-              "countSharePct": 2.0689655172413794,
-              "balanceSharePct": 39.124789454695964,
+              "countSharePct": 2.083333333333333,
+              "balanceSharePct": 39.168970769689736,
               "color": "#e8ddd4"
             },
             {
@@ -2860,18 +2860,18 @@
               "max": 1000000,
               "count": 9,
               "balance": 1886961.824596,
-              "countSharePct": 6.206896551724138,
-              "balanceSharePct": 4.10601148592821,
+              "countSharePct": 6.25,
+              "balanceSharePct": 4.110648162300308,
               "color": "#9b8cff"
             },
             {
               "label": "Crabs",
               "min": 10000,
               "max": 100000,
-              "count": 11,
-              "balance": 433139.21,
-              "countSharePct": 7.586206896551724,
-              "balanceSharePct": 0.9425069167188374,
+              "count": 10,
+              "balance": 381302.261,
+              "countSharePct": 6.944444444444445,
+              "balanceSharePct": 0.8306471376528297,
               "color": "#70bad2"
             },
             {
@@ -2880,13 +2880,13 @@
               "max": 10000,
               "count": 120,
               "balance": 126235.20835,
-              "countSharePct": 82.75862068965517,
-              "balanceSharePct": 0.2746866463629251,
+              "countSharePct": 83.33333333333334,
+              "balanceSharePct": 0.27499683377649825,
               "color": "#6b7280"
             }
           ]
         },
-        "asOf": "2026-12-05T00:36:33.222Z"
+        "asOf": "2026-12-06T00:39:19.550Z"
       },
       "brixTokens": {
         "source": "MegaETH Blockscout",
@@ -3770,16 +3770,12 @@
           }
         ],
         "spotTvl": {
-          "asOf": "2026-12-05T00:36:33.270Z",
-          "defillamaCurrentUsd": 128570.1881,
-          "blockscoutLiveUsd": 138737.607877,
+          "asOf": "2026-12-06T00:39:19.611Z",
+          "defillamaCurrentUsd": 131961.42438,
+          "blockscoutLiveUsd": 140645.141752,
           "methodology": "DefiLlama counts WETH, USDM, USDT0, BTC.B, and WITRY held by the WorldInc exchange contract. Blockscout live view also shows MEGA and dust balances.",
           "exchangeAddress": "0x5e3Ae52EbA0F9740364Bd5dd39738e1336086A8b",
           "history": [
-            {
-              "timestamp": 1794009599999,
-              "value": 657534.52334
-            },
             {
               "timestamp": 1794095999999,
               "value": 659842.44132
@@ -3895,22 +3891,26 @@
             {
               "timestamp": 1796515199999,
               "value": 128570.1881
+            },
+            {
+              "timestamp": 1796601599999,
+              "value": 131961.42438
             }
           ],
           "tokens": [
             {
               "symbol": "USDM",
               "amount": 116166.12540239115,
-              "priceUsd": 0.986282,
-              "usd": 114572.55849412114,
+              "priceUsd": 1.003,
+              "usd": 116514.62377859831,
               "address": "0xFAfDdbb3FC7688494971a79cc65DCa3EF82079E7",
               "color": "#6DD0A9"
             },
             {
               "symbol": "WETH",
               "amount": 7.811790629756,
-              "priceUsd": 1404.97,
-              "usd": 10975.331481088915,
+              "priceUsd": 1334.96,
+              "usd": 10428.428019099665,
               "address": "0x4200000000000000000000000000000000000006",
               "color": "#7EAAD4"
             },
@@ -3925,24 +3925,24 @@
             {
               "symbol": "MEGA",
               "amount": 113007.32119525997,
-              "priceUsd": 0.03408625,
-              "usd": 3851.99580209193,
+              "priceUsd": 0.039072,
+              "usd": 4415.422053741198,
               "address": "0x28B7E77f82B25B95953825F1E3eA0E36c1c29861",
               "color": "#FF8AA8"
             },
             {
               "symbol": "BTC.B",
               "amount": 0.03458609,
-              "priceUsd": 44651,
-              "usd": 1544.30350459,
+              "priceUsd": 43176,
+              "usd": 1493.28902184,
               "address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
               "color": "#F4D35E"
             },
             {
               "symbol": "USDT0",
               "amount": 422.518298,
-              "priceUsd": 0.999091,
-              "usd": 422.134228867118,
+              "priceUsd": 0.998997,
+              "usd": 422.094512147106,
               "address": "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb",
               "color": "#9AA7C2"
             }
@@ -5150,6 +5150,10 @@
             },
             {
               "timestamp": 1796342400000,
+              "value": 0
+            },
+            {
+              "timestamp": 1796428800000,
               "value": 0
             }
           ]
@@ -6460,6 +6464,10 @@
               {
                 "timestamp": 1796342400000,
                 "value": 0
+              },
+              {
+                "timestamp": 1796428800000,
+                "value": 0
               }
             ]
           }
@@ -7619,6 +7627,10 @@
             {
               "timestamp": 1796342400000,
               "value": 0
+            },
+            {
+              "timestamp": 1796428800000,
+              "value": 0
             }
           ]
         },
@@ -7672,16 +7684,16 @@
           ]
         },
         "tokenPrices": {
-          "USDM": 0.986282,
-          "WETH": 1404.97,
-          "USDT0": 0.999091,
-          "BTC.B": 44651,
+          "USDM": 1.003,
+          "WETH": 1334.96,
+          "USDT0": 0.998997,
+          "BTC.B": 43176,
           "WITRY": 0.02447906,
-          "MEGA": 0.03408625,
+          "MEGA": 0.039072,
           "SOL": 95.27699835598168,
           "HYPE": 40.85562300679958
         },
-        "asOf": "2026-12-05T00:36:33.270Z"
+        "asOf": "2026-12-06T00:39:19.611Z"
       },
       "euphoria": {
         "fetchedAt": "2026-09-25T00:59:05.177Z",
@@ -28028,10 +28040,10 @@
         }
       },
       "hitone": {
-        "fetchedAt": "2026-12-05T00:36:39.365Z",
+        "fetchedAt": "2026-12-06T00:39:23.759Z",
         "dataWindowUtc": {
-          "from": "2026-12-05T00:00:00Z",
-          "to": "2026-12-05T00:36:39.365Z"
+          "from": "2026-12-06T00:00:00Z",
+          "to": "2026-12-06T00:39:23.759Z"
         },
         "contract": "0xdf248bafe6fe9a73f201a125641e5c8bb20472f7",
         "contractUrl": "https://megaeth.blockscout.com/address/0xdf248bafe6fe9a73f201a125641e5c8bb20472f7",
@@ -29360,6 +29372,12 @@
               "volumeUsdm": 0,
               "txCount": 0,
               "transferCount": 0
+            },
+            {
+              "date": "2026-12-06",
+              "volumeUsdm": 0,
+              "txCount": 0,
+              "transferCount": 0
             }
           ]
         },
@@ -29371,7 +29389,7 @@
             "source": "MegaETH Blockscout USDM token transfers",
             "sourceUrl": "https://megaeth.blockscout.com/address/0xdf248bafe6fe9a73f201a125641e5c8bb20472f7",
             "label": "Unique USDM transfer counterparties over the last 24h from Blockscout.",
-            "fetchedAt": "2026-12-05T00:36:38.937Z"
+            "fetchedAt": "2026-12-06T00:39:23.397Z"
           },
           "points": [
             {
@@ -30244,6 +30262,10 @@
             },
             {
               "date": "2026-12-05",
+              "users": 0
+            },
+            {
+              "date": "2026-12-06",
               "users": 0
             }
           ]
@@ -42353,8 +42375,8 @@
           }
         ],
         "sync": {
-          "lastSyncedDate": "2026-12-05",
-          "latestBlock": 33633982
+          "lastSyncedDate": "2026-12-06",
+          "latestBlock": 33720548
         },
         "fees": {
           "reportStartDate": "2026-05-01",
@@ -44551,6 +44573,16 @@
               "netProfitPaidUsdm": 0,
               "txCount": 0,
               "transferCount": 0
+            },
+            {
+              "date": "2026-12-06",
+              "tradeFeeUsdm": 0,
+              "profitFeeUsdm": 0,
+              "totalFeeUsdm": 0,
+              "grossProfitUsdm": 0,
+              "netProfitPaidUsdm": 0,
+              "txCount": 0,
+              "transferCount": 0
             }
           ],
           "totals": {
@@ -44560,7 +44592,7 @@
             "grossProfitUsdm": 27707.675317,
             "netProfitPaidUsdm": 26322.29155
           },
-          "syncLastProcessedDate": "2026-12-05"
+          "syncLastProcessedDate": "2026-12-06"
         },
         "feeLedger": [
           {
